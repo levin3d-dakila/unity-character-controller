@@ -1,0 +1,21 @@
+{
+  "name": "com.agos.character-controller",
+  "version": "1.0.0",
+  "displayName": "Agos Character Controller",
+  "unity": "6000.0",
+  "description": "Modular capsule locomotion, character presentation, camera and designer tools.",
+  "samples": [
+    {
+      "displayName": "Controller Playground",
+      "description": "Authored traversal course and live preset comparison.",
+      "path": "Samples~/ControllerPlayground"
+    }
+  ],
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.audio": "1.0.0"
+  }
+}

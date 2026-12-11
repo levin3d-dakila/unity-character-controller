@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba49b4eb2a02432aa0936e799f074063, type: 3}
+  m_Name: Momentum Runner
+  m_EditorClassIdentifier: 
+  movement:
+    speed: 9
+    accelerationSeconds: 0.55
+    stoppingSeconds: 0.48
+    reversalSeconds: 0.82
+    cornerRetention: 0.85
+    backpedal: 0.9
+    strafe: 1
+    turnDegrees: 540
+    targetTurnDegrees: 900
+    instant: 0
+    facing: 0
+  presentation:
+    camera: {fileID: 11400000, guid: 745498ea54fc4a42b64f14593ff70e40, type: 2}
+    weight: 1.25

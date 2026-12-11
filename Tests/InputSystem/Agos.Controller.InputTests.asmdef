@@ -1,0 +1,1 @@
+{"name":"Agos.Controller.InputTests","references":["Agos.Controller","Agos.Controller.InputSystem","Unity.InputSystem","Unity.InputSystem.TestFramework"],"optionalUnityReferences":["TestAssemblies"],"defineConstraints":["AGOS_INPUT_SYSTEM"],"versionDefines":[{"name":"com.unity.inputsystem","expression":"1.0.0","define":"AGOS_INPUT_SYSTEM"}]}

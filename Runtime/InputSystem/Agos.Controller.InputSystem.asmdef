@@ -1,0 +1,1 @@
+{"name":"Agos.Controller.InputSystem","references":["Agos.Controller","Unity.InputSystem"],"defineConstraints":["AGOS_INPUT_SYSTEM"],"versionDefines":[{"name":"com.unity.inputsystem","expression":"1.0.0","define":"AGOS_INPUT_SYSTEM"}]}
