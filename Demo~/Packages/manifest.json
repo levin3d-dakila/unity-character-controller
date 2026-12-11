@@ -1,8 +1,0 @@
-{
-  "dependencies": {
-    "com.agos.character-controller": "file:../..",
-    "com.unity.inputsystem": "1.20.0",
-    "com.unity.test-framework": "1.8.0"
-  },
-  "testables": ["com.agos.character-controller", "com.unity.inputsystem"]
-}
