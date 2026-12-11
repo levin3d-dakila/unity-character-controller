@@ -1,12 +1,14 @@
 {
   "name": "com.agos.character-controller",
   "version": "1.0.0",
+  "license": "MIT",
   "displayName": "Agos Character Controller",
   "unity": "6000.0",
   "description": "Modular capsule locomotion, character presentation, camera and designer tools.",
   "samples": [
     {
-      "displayName": "Controller Playground",
+      "license": "MIT",
+  "displayName": "Controller Playground",
       "description": "Authored traversal course and live preset comparison.",
       "path": "Samples~/ControllerPlayground"
     }
