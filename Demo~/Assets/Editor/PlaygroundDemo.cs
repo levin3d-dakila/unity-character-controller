@@ -11,7 +11,7 @@ internal static class PlaygroundDemo
         if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
             return;
 
-        var sample = Sample.FindByPackageInfo("com.agos.character-controller", null)
+        var sample = Sample.FindByPackage("com.agos.character-controller", null)
             .Single(item => item.displayName == "Controller Playground");
 
         if (!sample.isImported && !sample.Import(Sample.ImportOptions.None))

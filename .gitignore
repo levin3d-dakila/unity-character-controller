@@ -28,3 +28,9 @@ TestResults/
 *.tgz
 .consulo/
 .gradle/
+/Demo~/Assets/Samples/
+/Demo~/Assets/Samples.meta
+/Demo~/Assets/SceneTemplateSettings.json*
+/Demo~/ProjectSettings/*
+!/Demo~/ProjectSettings/ProjectVersion.txt
+!/Demo~/ProjectSettings/ProjectSettings.asset

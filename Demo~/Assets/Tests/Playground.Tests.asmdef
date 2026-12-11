@@ -1,0 +1,5 @@
+{
+  "name": "Playground.Tests",
+  "references": ["Agos.Controller"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
