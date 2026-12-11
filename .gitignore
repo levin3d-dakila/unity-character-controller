@@ -31,6 +31,5 @@ TestResults/
 /Assets/Samples/
 /Assets/Samples.meta
 /Assets/SceneTemplateSettings.json*
-/ProjectSettings/*
-!/ProjectSettings/ProjectVersion.txt
-!/ProjectSettings/ProjectSettings.asset
+/ProjectSettings/ProjectAuditorSettings.asset
+/ProjectSettings/SceneTemplateSettings.json

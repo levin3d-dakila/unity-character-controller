@@ -24,8 +24,8 @@ namespace Agos.Controller.Tests
                 foreach (var transform in root.GetComponentsInChildren<Transform>(true))
                     Assert.Zero(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(transform.gameObject), transform.name);
 
-            var core = Object.FindFirstObjectByType<CharacterControllerCore>();
-            var camera = Object.FindFirstObjectByType<CharacterCameraRig>();
+            var core = Object.FindAnyObjectByType<CharacterControllerCore>();
+            var camera = Object.FindAnyObjectByType<CharacterCameraRig>();
             Assert.AreEqual(core, camera.character);
             Assert.IsNotNull(core.profile);
             ((MonoBehaviour)core.GetComponent("PlaygroundControls")).enabled = false;

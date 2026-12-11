@@ -1,0 +1,11 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Samples/Agos Character Controller/1.0.0/Controller Playground/ControllerPlayground.unity
+    guid: f6af036e24d0b4c4f897c737987d9d93
+  m_configObjects: {}
